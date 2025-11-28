@@ -2,6 +2,9 @@
 
 A browser-based Sokoban puzzle game built with p5.js, featuring 60 classic levels and retro-style graphics.
 
+**[🎮 Play Now](https://ss73.github.io/sokoban-js/)**
+
+
 ## Features
 
 - 🎮 60 classic Sokoban levels
